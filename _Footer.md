@@ -1,0 +1,1 @@
+[prva glava](https://wordproject.org/bibles/ti/01/1.htm)
